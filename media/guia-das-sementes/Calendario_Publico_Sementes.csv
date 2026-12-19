@@ -1,0 +1,251 @@
+﻿Semente;Tipo;Raridade;Época ideal;Em época (meses);Fora de época (meses)
+Alface crespa;Hortaliças;Comum;Ano todo;1;—
+Rabanete;Hortaliças;Comum;Ano todo;1;—
+Cenoura;Hortaliças;Comum;Ano todo;1;—
+Tomate;Hortaliças;Comum;Nov a Mar;2;6
+Sorgo;Cereais e grãos;Comum;Nov a Mar;2;6
+Pepino;Hortaliças;Comum;Ago a Fev;1;3
+Pimentão verde;Hortaliças;Comum;Set a Fev;2;6
+Laranja;Frutíferas;Comum;Set a Mar;2;6
+Cana-de-açúcar;Culturas industriais;Comum;Dez a Abr;3;9
+Cravo;Flores ornamentais;Comum;Dez a Abr;1;3
+Melancia;Frutíferas;Comum;Set a Mar;1;3
+Limão;Frutíferas;Comum;Set a Mar;3;9
+Mamão;Frutíferas;Comum;Set a Mar;3;9
+Abobrinha;Hortaliças;Comum;Jan a Mai;2;6
+Melão amarelo;Frutíferas;Comum;Set a Mar;2;6
+Abóbora;Hortaliças;Comum;Fev a Jun;1;3
+Acelga;Hortaliças;Comum;Fev a Jun;1;3
+Cevada;Cereais e grãos;Comum;Mai;2;6
+Salsinha;Ervas e temperos;Comum;Ano todo;2;—
+Ervilha verde;Leguminosas;Comum;Abr a Jun;2;6
+Canola;Culturas industriais;Comum;Abr a Ago;3;9
+Aveia;Cereais e grãos;Comum;Mai a Set;2;6
+Beterraba;Hortaliças;Comum;Ano todo;2;—
+Alface romana;Hortaliças;Comum;Ano todo;1;—
+Feijão-fradinho;Leguminosas;Comum;Mai a Set;2;6
+Orégano;Ervas e temperos;Comum;Mai a Set;2;6
+Feijão branco;Leguminosas;Comum;Mai a Set;2;6
+Repolho verde;Hortaliças;Comum;Fev a Jul;1;3
+Cebola;Hortaliças;Comum;Mar a Nov;2;6
+Chuchu;Hortaliças;Comum;Ago a Set;1;3
+Escarola;Hortaliças;Comum;Jun a Out;1;3
+Nabo;Hortaliças;Comum;Jun a Out;1;3
+Trigo;Cereais e grãos;Comum;Jun a Out;2;6
+Zínia;Flores ornamentais;Comum;Jun a Out;1;3
+Rúcula;Hortaliças;Comum;Jun a Out;1;3
+Almeirão;Hortaliças;Comum;Ano todo;1;—
+Calêndula;Flores ornamentais;Comum;Jun a Out;2;6
+Chicória;Hortaliças;Comum;Jun a Out;2;6
+Banana;Frutíferas;Comum;Jun a Out;3;9
+Painço;Cereais e grãos;Comum;Jul a Nov;2;6
+Couve-manteiga;Hortaliças;Comum;Ano todo;1;—
+Lentilha;Leguminosas;Comum;Jul a Nov;2;6
+Feijão-de-corda;Leguminosas;Comum;Jul a Nov;2;6
+Milheto;Cereais e grãos;Comum;Jul a Nov;2;6
+Feijão carioca;Leguminosas;Comum;Jul a Nov;2;6
+Manjericão;Ervas e temperos;Comum;Set a Nov;2;6
+Algodão branco;Culturas industriais;Comum;Jul a Nov;3;9
+Pinheiro;Florestais e perenes;Comum;Set a Mar;5;15
+Margarida;Flores ornamentais;Comum;Ago a Dez;1;3
+Hortelã;Ervas e temperos;Comum;Set a Nov;1;3
+Petúnia;Flores ornamentais;Comum;Ago a Dez;1;3
+Agrião;Hortaliças;Comum;Ago a Dez;1;3
+Batata;Hortaliças;Comum;Ago a Dez;2;6
+Gergelim;Culturas industriais;Comum;Ago a Dez;3;9
+Milho amarelo;Cereais e grãos;Comum;Out a Nov;2;6
+Milho branco;Cereais e grãos;Comum;Out a Nov;2;6
+Milho-pipoca;Cereais e grãos;Comum;Out a Nov;2;6
+Cebolinha;Ervas e temperos;Comum;Ano todo;1;—
+Arroz branco;Cereais e grãos;Comum;Set a Jan;2;6
+Coentro;Ervas e temperos;Comum;Set a Fev;2;6
+Feijão preto;Leguminosas;Comum;Out a Fev;1;3
+Eucalipto;Florestais e perenes;Comum;Set a Mar;3;9
+Alface americana;Hortaliças;Comum;Ano todo;1;—
+Girassol;Flores ornamentais;Comum;Out a Fev;2;6
+Quiabo;Hortaliças;Incomum;Ago a Jan;1;3
+Pimentão amarelo;Hortaliças;Incomum;Set a Fev;2;6
+Maracujá;Frutíferas;Incomum;Set a Mar;3;9
+Pimenta dedo-de-moça;Ervas e temperos;Incomum;Dez a Jan;2;6
+Manga;Frutíferas;Incomum;Set a Mar;3;9
+Arroz integral;Cereais e grãos;Incomum;Nov a Mar;2;6
+Berinjela;Hortaliças;Incomum;Dez a Abr;1;3
+Pimenta biquinho;Ervas e temperos;Incomum;Set a Fev;3;9
+Jiló;Hortaliças;Incomum;Dez a Abr;2;6
+Pimentão vermelho;Hortaliças;Incomum;Set a Fev;4;12
+Mandioca;Hortaliças;Incomum;Dez a Abr;1;3
+Abacaxi;Frutíferas;Incomum;Set a Mar;3;9
+Capim-limão;Ervas e temperos;Incomum;Jan a Mai;2;6
+Cipreste;Florestais e perenes;Incomum;Set a Mar;3;9
+Louro;Ervas e temperos;Incomum;Jan a Mai;2;6
+Coco;Frutíferas;Incomum;Set a Mar;3;9
+Melão cantalupo;Frutíferas;Incomum;Set a Mar;2;6
+Tomate-cereja;Hortaliças;Incomum;Jan a Mai;2;6
+Soja;Leguminosas;Incomum;Jan a Mai;2;6
+Crisântemo;Flores ornamentais;Incomum;Fev a Jun;2;6
+Brócolis;Hortaliças;Incomum;Fev a Jul;1;3
+Goiaba;Frutíferas;Incomum;Fev a Jun;3;9
+Alho;Hortaliças;Incomum;Mar a Abr;2;6
+Feijão-fava;Leguminosas;Incomum;Mar a Jul;2;6
+Grão-de-bico;Leguminosas;Incomum;Abr a Ago;2;6
+Feijão vermelho;Leguminosas;Incomum;Abr a Ago;2;6
+Ervilha torta;Leguminosas;Incomum;Abr a Jun;2;6
+Tangerina;Frutíferas;Incomum;Abr a Ago;3;9
+Acerola;Frutíferas;Incomum;Abr a Ago;2;6
+Mostarda;Hortaliças;Incomum;Mai a Set;1;3
+Espinafre;Hortaliças;Incomum;Mar a Ago;1;3
+Repolho roxo;Hortaliças;Incomum;Fev a Jul;1;3
+Couve-flor;Hortaliças;Incomum;Fev a Jul;1;3
+Trigo-sarraceno;Cereais e grãos;Incomum;Mai a Set;2;6
+Centeio;Cereais e grãos;Incomum;Mai a Set;2;6
+Amendoim;Leguminosas;Incomum;Jun a Out;2;6
+Triticale;Cereais e grãos;Incomum;Jun a Out;2;6
+Batata-doce;Hortaliças;Incomum;Jun a Out;2;6
+Alface roxa;Hortaliças;Incomum;Ano todo;1;—
+Alho-poró;Hortaliças;Incomum;Jul a Nov;1;3
+Alecrim;Ervas e temperos;Incomum;Set a Nov;2;6
+Urucum;Culturas industriais;Incomum;Jul a Nov;3;9
+Sálvia;Ervas e temperos;Incomum;Set a Out;3;9
+Cosmos;Flores ornamentais;Incomum;Ago a Dez;1;3
+Manjericão roxo;Ervas e temperos;Incomum;Set a Nov;2;6
+Quinoa;Cereais e grãos;Incomum;Ago a Dez;2;6
+Mamona;Culturas industriais;Incomum;Ago a Dez;3;9
+Violeta;Flores ornamentais;Incomum;Ago a Dez;3;9
+Salgueiro;Florestais e perenes;Incomum;Set a Mar;4;12
+Girassol oleaginoso;Culturas industriais;Incomum;Ago a Dez;3;9
+Tomilho;Ervas e temperos;Incomum;Ago a Dez;2;6
+Linho;Culturas industriais;Incomum;Set a Jan;2;6
+Erva-doce;Ervas e temperos;Incomum;Set a Jan;2;6
+Bertalha;Hortaliças;Incomum;Set a Jan;1;3
+Bambu;Florestais e perenes;Incomum;Set a Mar;3;9
+Arroz vermelho;Cereais e grãos;Incomum;Set a Jan;2;6
+Verbena;Flores ornamentais;Incomum;Set a Jan;1;3
+Maxixe;Hortaliças;Incomum;Set a Jan;1;3
+Amor-perfeito;Flores ornamentais;Incomum;Set a Jan;1;3
+Morango;Frutíferas;Incomum;Set a Mar;1;3
+Hibisco;Flores ornamentais;Incomum;Out a Fev;2;6
+Begônia;Flores ornamentais;Incomum;Out a Fev;2;6
+Juta;Culturas industriais;Incomum;Out a Fev;3;9
+Inhame;Hortaliças;Rara;Nov a Mar;2;6
+Funcho;Hortaliças;Rara;Nov a Mar;1;3
+Framboesa;Frutíferas;Rara;Set a Mar;3;9
+Caqui;Frutíferas;Rara;Set a Mar;3;9
+Dália;Flores ornamentais;Rara;Nov a Mar;2;6
+Pitanga;Frutíferas;Rara;Set a Mar;2;6
+Aspargo;Hortaliças;Rara;Dez a Abr;1;3
+Tremoço;Leguminosas;Rara;Dez a Abr;2;6
+Figo;Frutíferas;Rara;Set a Mar;2;6
+Pêssego;Frutíferas;Rara;Set a Mar;3;9
+Pera;Frutíferas;Rara;Set a Mar;3;9
+Pimenta malagueta;Ervas e temperos;Rara;Set a Fev;3;9
+Ameixa;Frutíferas;Rara;Set a Mar;2;6
+Cedro;Florestais e perenes;Rara;Set a Mar;5;15
+Aloe vera;Especiais e exóticas;Rara;Dez a Abr;2;6
+Cacto palma;Especiais e exóticas;Rara;Dez a Abr;2;6
+Abacate;Frutíferas;Rara;Set a Mar;3;9
+Amora;Frutíferas;Rara;Set a Mar;3;9
+Carambola;Frutíferas;Rara;Set a Mar;3;9
+Uva roxa;Frutíferas;Rara;Set a Mar;4;12
+Maçã;Frutíferas;Rara;Set a Mar;3;9
+Açafrão-da-terra;Especiais e exóticas;Rara;Jan a Mai;2;6
+Lírio;Flores ornamentais;Rara;Fev a Jun;2;6
+Araucária;Florestais e perenes;Rara;Mar a Jul;4;12
+Amaranto;Cereais e grãos;Rara;Abr a Ago;2;6
+Caju;Frutíferas;Rara;Abr a Ago;3;9
+Carvalho;Florestais e perenes;Rara;Mai a Set;5;15
+Ora-pro-nóbis;Hortaliças;Rara;Mai a Set;2;6
+Taioba;Hortaliças;Rara;Mai a Set;1;3
+Gengibre;Especiais e exóticas;Rara;Jun a Out;2;6
+Uva verde;Frutíferas;Rara;Jun a Out;3;9
+Chá-verde;Culturas industriais;Rara;Jun a Out;2;6
+Cará;Hortaliças;Rara;Jun a Out;3;9
+Teff;Cereais e grãos;Rara;Jul a Nov;2;6
+Manjerona;Ervas e temperos;Rara;Set a Nov;1;3
+Pimenta jalapeño;Ervas e temperos;Rara;Set a Fev;3;9
+Café arábica;Culturas industriais;Rara;Jul a Nov;2;6
+Chá-preto;Culturas industriais;Rara;Jul a Nov;2;6
+Endro;Ervas e temperos;Rara;Ago a Dez;2;6
+Jasmim;Flores ornamentais;Rara;Ago a Dez;2;6
+Gérbera;Flores ornamentais;Rara;Ago a Dez;1;3
+Estragão;Ervas e temperos;Rara;Ago a Dez;1;3
+Oliveira;Florestais e perenes;Rara;Set a Mar;4;12
+Celósia;Flores ornamentais;Rara;Ago a Dez;3;9
+Lobélia;Flores ornamentais;Rara;Ago a Dez;2;6
+Segurelha;Ervas e temperos;Rara;Ago a Dez;2;6
+Boca-de-leão;Flores ornamentais;Rara;Set a Jan;2;6
+Arroz preto;Cereais e grãos;Rara;Set a Jan;2;6
+Milho roxo;Cereais e grãos;Rara;Out a Nov;2;6
+Tabaco;Culturas industriais;Rara;Set a Jan;3;9
+Cerefólio;Ervas e temperos;Rara;Set a Jan;2;6
+Tulipa;Flores ornamentais;Rara;Set a Jan;2;6
+Melissa;Ervas e temperos;Rara;Out a Fev;1;3
+Sisal;Culturas industriais;Rara;Out a Fev;3;9
+Café robusta;Culturas industriais;Rara;Out a Fev;3;9
+Abóbora japonesa;Hortaliças;Rara;Out a Fev;2;6
+Amendoeira;Florestais e perenes;Rara;Set a Mar;4;12
+Jabuticaba;Frutíferas;Épica;Set a Mar;3;9
+Fruta-do-dragão branca;Especiais e exóticas;Épica;Nov a Mar;2;6
+Açaí;Frutíferas;Épica;Set a Mar;3;9
+Kiwano;Especiais e exóticas;Épica;Nov a Mar;3;9
+Pitaya vermelha;Especiais e exóticas;Épica;Nov a Mar;2;6
+Kiwi;Frutíferas;Épica;Set a Mar;3;9
+Pitaya amarela;Especiais e exóticas;Épica;Dez a Abr;2;6
+Cânhamo industrial;Culturas industriais;Épica;Jan a Mai;3;9
+Mirtilo;Frutíferas;Épica;Set a Mar;3;9
+Alcachofra;Hortaliças;Épica;Jan a Mai;2;6
+Cereja;Frutíferas;Épica;Set a Mar;3;9
+Alcaparra;Especiais e exóticas;Épica;Fev a Jun;2;6
+Azaleia;Flores ornamentais;Épica;Fev a Jun;2;6
+Hortênsia;Flores ornamentais;Épica;Fev a Jun;2;6
+Cacau;Culturas industriais;Épica;Mar a Jul;2;6
+Graviola;Frutíferas;Épica;Abr a Ago;2;6
+Groselha;Frutíferas;Épica;Abr a Ago;4;12
+Algodão colorido;Culturas industriais;Épica;Mai a Set;3;9
+Romã;Frutíferas;Épica;Mai a Set;3;9
+Cebola roxa;Hortaliças;Épica;Mar a Nov;2;6
+Guaraná;Culturas industriais;Épica;Jul a Nov;3;9
+Feijão azuki;Leguminosas;Épica;Jul a Nov;2;6
+Lavanda culinária;Ervas e temperos;Épica;Jul a Nov;2;6
+Jacarandá;Florestais e perenes;Épica;Set a Mar;3;9
+Tamarindo;Especiais e exóticas;Épica;Ago a Dez;3;9
+Pimenta-do-reino;Ervas e temperos;Épica;Ago a Dez;2;6
+Physalis;Frutíferas;Épica;Set a Mar;2;6
+Gladíolo;Flores ornamentais;Épica;Ago a Dez;2;6
+Jaca;Especiais e exóticas;Épica;Ago a Dez;3;9
+Prímula;Flores ornamentais;Épica;Set a Jan;2;6
+Ipê-amarelo;Florestais e perenes;Épica;Set a Mar;4;12
+Ipê-roxo;Florestais e perenes;Épica;Set a Mar;5;15
+Seringueira;Florestais e perenes;Épica;Set a Mar;5;15
+Dendê;Culturas industriais;Épica;Set a Jan;2;6
+Orquídea;Flores ornamentais;Épica;Out a Fev;2;6
+Nogueira;Florestais e perenes;Épica;Set a Mar;4;12
+Íris;Flores ornamentais;Épica;Out a Fev;2;6
+Papoula ornamental;Flores ornamentais;Épica;Out a Fev;2;6
+Camélia;Flores ornamentais;Épica;Out a Fev;2;6
+Semente elétrica;Fantásticas;Lendária;Nov a Mar;5;15
+Rambutã;Especiais e exóticas;Lendária;Nov a Mar;3;9
+Lichia;Frutíferas;Lendária;Set a Mar;3;9
+Monstera deliciosa;Especiais e exóticas;Lendária;Nov a Mar;2;6
+Cardamomo;Especiais e exóticas;Lendária;Dez a Abr;2;6
+Cupuaçu;Frutíferas;Lendária;Set a Mar;3;9
+Baunilha;Especiais e exóticas;Lendária;Dez a Abr;3;9
+Mangostão;Especiais e exóticas;Lendária;Jan a Mai;3;9
+Durian;Especiais e exóticas;Lendária;Fev a Jun;3;9
+Semente dourada;Fantásticas;Lendária;Mar a Jul;3;9
+Longan;Especiais e exóticas;Lendária;Abr a Ago;2;6
+Semente congelada;Fantásticas;Lendária;Jun a Ago;4;12
+Wasabi;Especiais e exóticas;Lendária;Jun a Out;3;9
+Pitaia roxa;Especiais e exóticas;Lendária;Jun a Out;3;9
+Baobá;Florestais e perenes;Lendária;Set a Mar;6;18
+Sequoia;Florestais e perenes;Lendária;Set a Mar;6;18
+Castanheira-do-pará;Florestais e perenes;Lendária;Set a Mar;3;9
+Rosa;Flores ornamentais;Lendária;Ago a Dez;2;6
+Mogno;Florestais e perenes;Lendária;Set a Mar;4;12
+Pau-brasil;Florestais e perenes;Lendária;Set a Mar;4;12
+Semente de magma;Fantásticas;Mítica;Dez a Fev;3;9
+Semente ancestral;Fantásticas;Mítica;Dez a Abr;6;18
+Semente solar;Fantásticas;Mítica;Jan a Mai;3;9
+Semente fantasma;Fantásticas;Mítica;Fev a Jun;3;9
+Semente arco-íris;Fantásticas;Mítica;Jun a Out;2;6
+Semente lunar;Fantásticas;Mítica;Mai a Set;3;9
+Semente de cristal;Fantásticas;Mítica;Set a Jan;5;15
